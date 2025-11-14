@@ -1,0 +1,45 @@
+{
+  "expo": {
+    "name": "mapas",
+    "slug": "mapas",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "newArchEnabled": true,
+    "splash": {
+      "image": "./assets/splash-icon.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#ffffff"
+    },
+    "plugins": [
+      [
+        "expo-location", {
+        "locationAlwaysAndWhenInUsePermission": "Permitir acceso a tu ubicacion para mostrar el mapa"
+      }
+    ],
+    "expo-asset",
+    "expo-font"
+      ],
+    "ios": {
+      "supportsTablet": true,
+      "infoPlist": {
+        "NSLocationInUseUsageDescription": "Necesitamos tu ubicacion para mostrar el mapa"
+      }
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#ffffff"
+      },
+      "edgeToEdgeEnabled": true,
+      "permissions": [
+        "ACCESS_FINE_LOCATION",
+        "ACCESS_COARSE_LOCATION"
+      ]
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    }
+  }
+}
